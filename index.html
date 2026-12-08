@@ -2840,7 +2840,7 @@
   var svcOn={grooming:true,foster:true,mating:true};
   function filterService(s){svcOn[s]=!svcOn[s];document.getElementById('tog-'+s).classList.toggle('on',svcOn[s]);document.getElementById('sb-'+s).classList.toggle('active',svcOn[s]);var elId=s==='mating'?'mating':'service-'+s;var el=document.getElementById(elId);if(el)el.style.display=svcOn[s]?'':'none';}
   // ── Gallery pagination state ──
-  var galBreed='all', galStatus='all', galPage=1, galPerPage=12, galPriceMin=0, galPriceMax=999999;
+  var galBreed='all', galStatus='all', galPage=1, galPerPage=15, galPriceMin=0, galPriceMax=999999;
 
   function showTab(breed,btn){
     document.querySelectorAll('#gallery .tab').forEach(function(t){t.classList.remove('active');});
