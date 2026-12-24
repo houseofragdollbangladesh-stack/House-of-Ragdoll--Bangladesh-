@@ -968,6 +968,38 @@
     .cat-card .cat-info{flex:1;display:flex;flex-direction:column;align-items:flex-start;}
     .cat-card .cat-info > div:not([style*="inline-block"]){align-self:stretch;}
     .cat-card .card-btns{margin-top:auto;padding-top:.6rem;}
+  
+    /* ── Glass kitten cards: soft colour behind, frosted panels in front ── */
+    #gallery.gallery-wrap{
+      background:
+        radial-gradient(540px 440px at 6% 8%,rgba(91,155,213,.30),transparent 70%),
+        radial-gradient(580px 480px at 96% 24%,rgba(200,151,58,.28),transparent 70%),
+        radial-gradient(520px 460px at 12% 50%,rgba(214,140,170,.20),transparent 70%),
+        radial-gradient(560px 480px at 88% 66%,rgba(91,155,213,.22),transparent 70%),
+        radial-gradient(520px 460px at 22% 90%,rgba(200,151,58,.22),transparent 70%),
+        linear-gradient(180deg,#f2ede5 0%,#f7f2ea 100%);
+    }
+    #gallery .cat-card{
+      background:rgba(255,255,255,.52);
+      -webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);
+      border:1px solid rgba(255,255,255,.78);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 14px 34px -18px rgba(20,33,61,.38);
+    }
+    #gallery .cat-card:hover{
+      background:rgba(255,255,255,.68);
+      border-color:rgba(255,255,255,.95);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 26px 46px -20px rgba(20,33,61,.42);
+    }
+    #gallery .cat-price{color:#475569;}
+    #gallery .btn-cart-add{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.85);}
+    #gallery .btn-cart-add:hover{background:var(--gold-light);}
+    #gallery .photo-hint span{background:rgba(255,255,255,.6);}
+    @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+      #gallery .cat-card{background:rgba(255,255,255,.94);}
+    }
+    @media(prefers-reduced-transparency:reduce){
+      #gallery .cat-card{background:rgba(255,255,255,.96);-webkit-backdrop-filter:none;backdrop-filter:none;}
+    }
   </style>
 <!-- Google Search Verification - replace with your code from Google Search Console -->
 <meta content="googlef706da5fc7141cae" name="google-site-verification"/>
